@@ -1,0 +1,11 @@
+{
+  "appId": "app.shape.adaptive",
+  "appName": "Tessera",
+  "webDir": "www",
+  "server": {
+    "androidScheme": "https"
+  },
+  "android": {
+    "backgroundColor": "#f6f3ee"
+  }
+}

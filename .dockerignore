@@ -1,0 +1,10 @@
+node_modules
+android
+www
+.env
+.env.*
+*.zip
+.git
+.idea
+docs
+test

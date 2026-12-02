@@ -1,0 +1,37 @@
+{
+  "name": "v2-adaptive-ai",
+  "version": "0.2.0",
+  "private": true,
+  "description": "Third-generation AI interface: adaptive workspaces that take the shape of your intent instead of a chat log.",
+  "type": "module",
+  "main": "server/index.js",
+  "scripts": {
+    "start": "node server/index.js",
+    "dev": "node --watch server/index.js",
+    "mock": "node server/index.js --mock",
+    "phone": "node scripts/phone.js",
+    "phone:mock": "node scripts/phone.js --mock",
+    "test": "node --test test/*.test.js",
+    "build": "node scripts/build.js",
+    "build:android": "node scripts/build.js --android",
+    "android": "npx cap open android",
+    "postinstall": "node scripts/patch-plugins.js"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "^1.14.0",
+    "@capacitor-community/speech-recognition": "^7.0.1",
+    "@capacitor-community/text-to-speech": "^8.0.2",
+    "@capacitor/core": "^8.6.3",
+    "cloudflared": "^0.7.3",
+    "leaflet": "1.9.4",
+    "qrcode-terminal": "^0.12.0"
+  },
+  "devDependencies": {
+    "@capacitor/android": "^8.6.3",
+    "@capacitor/cli": "^8.6.3",
+    "esbuild": "^0.28.2"
+  }
+}
